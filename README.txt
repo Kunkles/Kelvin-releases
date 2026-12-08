@@ -48,6 +48,10 @@ can't reach the cameras.
 If you clicked Don't Allow by mistake: System Settings > Privacy &
 Security > Local Network, and turn Kelvin on.
 
+Kelvin > Check for Updates... says whether there's a newer Kelvin. It
+also looks once a day by itself, and only speaks up when there is one.
+With no internet, as on most sets, it says nothing.
+
 
 IMPORTANT BEFORE A SHOOT
 ------------------------
@@ -163,6 +167,12 @@ menu lists them, with their tints, and can add to it:
   was added to it. The camera's built-in ones can't be deleted, and it
   moves itself to another of its white balances when the one it's on
   goes, so check the card afterwards.
+- Change a Camera Memory to ... swaps one that was added for the white
+  balance the camera is on, like Add/Change Step's Change on the
+  camera. It deletes the old one and adds the new one, so it works with
+  the memory full. To delete the old one the camera has to go back to
+  it, so the picture shows that white balance for a moment before
+  returning.
 
 These are the same memories the camera's own menu and web remote show.
 An ALEXA's list can't be changed from Kelvin yet.
@@ -380,24 +390,27 @@ SHARING A CAMERA WITH YOUR OTHER TOOLS
 --------------------------------------
 
 A camera only lets so many things talk to it at once, and on some
-bodies that is one. noCAP is a separate free app that connects to each
-camera once and shares that connection, so Kelvin and whatever else you
-run can have the same camera at the same time. It also means one
-conversation with the camera instead of one per tool, which matters on
-a long radio link.
+bodies that is one. CamControlHub is a separate free app that connects
+to each camera once and shares that connection, so Kelvin and whatever
+else you run can have the same camera at the same time. It also means
+one conversation with the camera instead of one per tool, which matters
+on a long radio link.
 
-  1. Install and open noCAP, and add your cameras to it.
+  1. Install and open CamControlHub, and add your cameras to it.
   2. In Kelvin: Settings > Bridge, switch it on. The address is
-     127.0.0.1:5260 when noCAP is on this Mac, which is the usual case.
-  3. On each card, Camera Settings... > Bridge, and pick which noCAP
-     camera that card is.
+     127.0.0.1:5260 when CamControlHub is on this Mac, which is the
+     usual case.
+  3. On each card, Camera Settings... > Bridge, and pick which
+     CamControlHub camera that card is.
 
-Nothing is lost if noCAP isn't running. A card whose camera it can't
-reach goes to the camera's own address by itself within a few seconds,
-says "No bridge" beside anything it finds there, and moves back on when
-noCAP returns. Cards can be mixed: some through noCAP, some not.
+Nothing is lost if CamControlHub isn't running. A card whose camera it
+can't reach goes to the camera's own address by itself within a few
+seconds, says "No bridge" beside anything it finds there, and moves back
+on when CamControlHub returns. Cards can be mixed: some through
+CamControlHub, some not.
 
-noCAP is available separately; ask Ryan for it while it is in testing.
+CamControlHub is available separately; ask Ryan for it while it is in
+testing.
 
 
 TANGENT PANEL
@@ -406,7 +419,9 @@ TANGENT PANEL
 Kelvin can be driven from a Tangent panel (Element, Wave, Ripple).
 Install Tangent Hub from tangentwave.co.uk, connect the panel, and
 open Kelvin: the panel finds it on its own, and the sidebar says which
-panel is connected. Window > Use Tangent Panel turns this off.
+panel is connected. The Panel button in the toolbar (or Window > Use
+Tangent Panel) turns this off and on; off, the panel is left to your
+other apps, such as Livegrade, even with Kelvin in front.
 
 The panel has two modes; the B button steps between them.
 
@@ -419,10 +434,11 @@ The panel has two modes; the B button steps between them.
            with the two buttons beside it, so you can hold two cameras
            under your hands. Each ring is that camera's EI.
 
-Left and right on a ball is kelvin, up and down is tint,
-the same as the wheel on screen. A count is a fixed amount of warming,
-so a turn shifts the light by as much at 3200 K as at 8000 K. The A button is
-ALT: hold it for finer moves.
+Left and right on a ball is kelvin, up and down is tint, the same as
+the wheel on screen, and a diagonal roll moves both. A count is a fixed
+amount of warming, so a turn shifts the light by as much at 3200 K as
+at 8000 K; up or down, a count is a tenth of a CC. The A button is ALT:
+hold it for finer moves.
 
 The displays show which camera each ball is on and its values. On a
 panel with a bigger display, the same is spelled out in full.
@@ -445,7 +461,8 @@ A camera stays red (offline)
 The panel does nothing
   - Check Tangent Hub is installed and running, and that the panel is
     connected (Kelvin's sidebar says which panel it sees).
-  - Check Window > Use Tangent Panel is ticked.
+  - Check the Panel button in the toolbar is lit (or Window > Use
+    Tangent Panel is ticked).
   - Kelvin has to be the application the panel is on. The Hub switches
     that automatically when Kelvin is in front.
 

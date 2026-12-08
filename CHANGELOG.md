@@ -3,6 +3,40 @@
 Kelvin matches white balance and EI across ARRI ALEXA cameras, then
 moves them together. It was called CamMatch until 1.2.0.
 
+## 1.11.0 — 2026-12-08
+
+### Added
+- **Change a Camera Memory.** A VENICE card's (...) menu can swap one of
+  the white balances added to the camera for the one it's on, as
+  Add/Change Step's Change does on the camera. It's a delete and then an
+  add, so it works with the memory full; the camera shows the old white
+  balance for a moment while it's deleted.
+- **A Panel switch in the toolbar,** on a Mac with Tangent's Hub. Lit
+  while Kelvin is using the panel; off, the panel is left wholly to
+  other apps such as Livegrade.
+- **Check for Updates.** In the Kelvin menu. Kelvin also looks once a day
+  by itself and only says something when there's a version it hasn't
+  offered before; with no internet, as on most sets, it says nothing.
+
+### Fixed
+- **Tint on an ALEXA Mini LF went the wrong way.** A Mini LF counts tint
+  the other way round from Kelvin, so moving its puck toward green turned
+  the picture magenta. Kelvin now knows, so the wheel, the arrow keys,
+  the panel, the master and Copy to All all move a Mini LF the right
+  way, and its card still shows the camera's own numbers.
+- **The Tangent ball's up and down barely moved tint.** Tangent Hub
+  scales a ball by the range of what it controls, and tint's ±16 next
+  to kelvin's thousands turned a whole roll into a few tenths. Up and
+  down now move tint as freely as left and right move kelvin, a tenth
+  of a CC a count, so a diagonal roll is a diagonal move.
+
+### Changed
+- **The wheel speed goes twice as slow.** The tortoise end of Settings ›
+  Wheels › Wheel speed is now half what it was, and Fine slows with it.
+- **noCAP is now called CamControlHub.** Kelvin's settings and walkthrough
+  use the new name. Nothing else changes: cards set up to go through it
+  keep working.
+
 ## 1.10.0 — 2026-10-27
 
 ### Added
